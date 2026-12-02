@@ -12,10 +12,13 @@ I'm an undergraduate student at the [School of Computer and Communication](https
 
 My current interests focus on chart understanding and AI-assisted tools.
 
+# 🔔 News
+
+* **Dec. 2026** — RL-Former was accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
 
 # 📝 Selected Projects
-* **More Experiments Coming Soon**.  
-I am still exploring, learning, and building. More project updates will be added here over time.
+
+* **RL-Former** — Inference-time, inter-layer policy control for line-chart instance segmentation. **AAAI 2027.** [[Project details]](/projects/) [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
 
 
 # 🎯 Current Focus
