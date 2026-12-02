@@ -14,11 +14,11 @@ My current interests focus on chart understanding and AI-assisted tools.
 
 # 🔔 News
 
-* **Dec. 2026** — RL-Former was accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
+* **Dec. 2026** — Our paper **“MatPlot: A Large-Scale Real-World Dataset and Benchmark for Material Plot Understanding”** was accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
 
 # 📝 Selected Projects
 
-* **RL-Former** — Inference-time, inter-layer policy control for line-chart instance segmentation. **AAAI 2027.** [[Project details]](/projects/) [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
+* **MatPlot** — A large-scale, fine-grained benchmark for real-world material plot understanding. **AAAI 2027.** [[Project details]](/projects/) [[Paper / OpenReview]](https://openreview.net/forum?id=wlhPXZrw5g)
 
 
 # 🎯 Current Focus
